@@ -20,6 +20,7 @@ const workProjects = [
   { type: 'uiux', tag: 'DESIGN ORIGINAL', name: 'Dual Sense Product Card', desc: 'Gaming product card Ul with color selection, bold typography, and dark futuristic aesthetic.', image: 'assets/WhatsApp Image 2026-03-26 at 1.30.41 AM (4).jpeg' },
   { type: 'graphic', tag: 'SPILL', name: 'Spill Campus App Promo', desc: 'High-energy campus app promo with bold green gradient, Hinglish copy, and 3D UI mockups.', image: 'assets/WhatsApp Image 2026-03-26 at 1.29.55 AM (7).jpeg' },
   {
+    //This object added by gumnaam4
   type: 'uiux',
   tag: 'UI/UX Design  · BRAND IDENTITY · FREELANCE',
   name: 'MALIK – Automotive Catalogue App',
