@@ -60,6 +60,7 @@ function renderWorkCards() {
 
     /*const lbIdx = lightboxIndexByType[project.type]++;
     card.addEventListener('click', () => openLightbox(lbIdx, project.type));*/
+    //Opening projectPDF
     const lbIdx = lightboxIndexByType[project.type]++;
 
     card.addEventListener('click', () => {
