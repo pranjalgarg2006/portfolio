@@ -25,7 +25,7 @@ const workProjects = [
   name: 'MALIK – Automotive Catalogue App',
   desc: 'A premium mobile experience for discovering catalytic converters, exploring detailed product information, and checking live metal prices.',
   image: 'assets/Malik.jpeg',
-  pdf: 'assets\MALIK Case Study Minimal (1).pdf'
+  pdf: 'assets/MALIK Case Study Minimal (1).pdf'
 },
 ];
 
@@ -58,9 +58,17 @@ function renderWorkCards() {
     card.querySelector('.project-name').textContent = project.name;
     card.querySelector('.project-desc').textContent = project.desc;
 
+    /*const lbIdx = lightboxIndexByType[project.type]++;
+    card.addEventListener('click', () => openLightbox(lbIdx, project.type));*/
     const lbIdx = lightboxIndexByType[project.type]++;
-    card.addEventListener('click', () => openLightbox(lbIdx, project.type));
 
+    card.addEventListener('click', () => {
+      if (project.pdf) {
+        window.open(project.pdf, '_blank');
+    } else {
+        openLightbox(lbIdx, project.type);
+  }
+});
     grid.appendChild(card);
   });
 }
