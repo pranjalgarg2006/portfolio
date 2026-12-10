@@ -19,6 +19,14 @@ const workProjects = [
   { type: 'uiux', tag: 'UI Design · Replicated', name: 'Logitech MX Master 3S', desc: 'Premium dark-mode product page with editorial layout, large typography, and multi-angle product shots.', image: 'assets/WhatsApp Image 2026-03-26 at 1.30.41 AM (3).jpeg' },
   { type: 'uiux', tag: 'DESIGN ORIGINAL', name: 'Dual Sense Product Card', desc: 'Gaming product card Ul with color selection, bold typography, and dark futuristic aesthetic.', image: 'assets/WhatsApp Image 2026-03-26 at 1.30.41 AM (4).jpeg' },
   { type: 'graphic', tag: 'SPILL', name: 'Spill Campus App Promo', desc: 'High-energy campus app promo with bold green gradient, Hinglish copy, and 3D UI mockups.', image: 'assets/WhatsApp Image 2026-03-26 at 1.29.55 AM (7).jpeg' },
+  {
+  type: 'uiux',
+  tag: 'UI/UX Design  · BRAND IDENTITY · FREELANCE',
+  name: 'MALIK – Automotive Catalogue App',
+  desc: 'A premium mobile experience for discovering catalytic converters, exploring detailed product information, and checking live metal prices.',
+  image: 'assets/Malik.jpeg',
+  pdf: 'assets\MALIK Case Study Minimal (1).pdf'
+},
 ];
 
 // IMAGE DATA FOR LIGHTBOX (auto-filled from workProjects)
