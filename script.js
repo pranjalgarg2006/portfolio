@@ -64,7 +64,7 @@ function renderWorkCards() {
 
     card.addEventListener('click', () => {
       if (project.pdf) {
-        window.open(project.pdf, '_blank');
+        window.location.href = project.pdf;
     } else {
         openLightbox(lbIdx, project.type);
   }
