@@ -28,6 +28,14 @@ const workProjects = [
   image: 'assets/Malik.jpeg',
   pdf: 'assets/MALIK Case Study Minimal (1).pdf'
 },
+  {
+    type: 'uiux',
+    tag: 'UX CASE STUDY · PRODUCT DESIGN',
+    name: 'AttendEase – Smart Attendance Planner',
+    desc: 'A student-focused attendance management experience to track subject-wise attendance, calculate safe bunk limits, predict future attendance, and plan classes with confidence.',
+    image: 'assets/AttendEase.png',
+    link: 'https://your-attendease-website.com'
+  },
 ];
 
 // IMAGE DATA FOR LIGHTBOX (auto-filled from workProjects)
@@ -59,8 +67,9 @@ function renderWorkCards() {
     card.querySelector('.project-name').textContent = project.name;
     card.querySelector('.project-desc').textContent = project.desc;
 
+    const caseStudyUrl = project.pdf || project.link;
     const overlayButton = card.querySelector('.overlay-btn');
-    if (project.pdf) {
+    if (caseStudyUrl) {
       overlayButton.textContent = 'View Case Study';
       overlayButton.tabIndex = -1;
       overlayButton.setAttribute('aria-hidden', 'true');
@@ -70,7 +79,7 @@ function renderWorkCards() {
       card.addEventListener('keydown', (event) => {
         if (event.key === 'Enter') {
           event.preventDefault();
-          window.location.href = project.pdf;
+          window.location.href = caseStudyUrl;
         }
       });
     }
@@ -81,8 +90,8 @@ function renderWorkCards() {
     const lbIdx = lightboxIndexByType[project.type]++;
 
     card.addEventListener('click', () => {
-      if (project.pdf) {
-        window.location.href = project.pdf;
+      if (caseStudyUrl) {
+        window.location.href = caseStudyUrl;
     } else {
         openLightbox(lbIdx, project.type);
   }
