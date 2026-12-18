@@ -34,7 +34,7 @@ const workProjects = [
     name: 'AttendEase – Smart Attendance Planner',
     desc: 'A student-focused attendance management experience to track subject-wise attendance, calculate safe bunk limits, predict future attendance, and plan classes with confidence.',
     image: 'assets/AttendEase.png',
-    link: 'https://your-attendease-website.com'
+    link: 'https://swift-workshops-092126.framer.app/attendease'
   },
 ];
 
