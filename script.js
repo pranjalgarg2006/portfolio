@@ -1,5 +1,22 @@
 // WORK PROJECTS (edit this list instead of copy-pasting HTML cards)
 const workProjects = [
+  {
+    //This object added by gumnaam4
+    type: 'uiux',
+    tag: 'UI/UX Design  · BRAND IDENTITY · FREELANCE',
+    name: 'MALIK – Automotive Catalogue App',
+    desc: 'A premium mobile experience for discovering catalytic converters, exploring detailed product information, and checking live metal prices.',
+    image: 'assets/Malik.jpeg',
+    pdf: 'assets/MALIK Case Study Minimal (1).pdf'
+  },
+  {
+    type: 'uiux',
+    tag: 'UX CASE STUDY · PRODUCT DESIGN',
+    name: 'AttendEase – Smart Attendance Planner',
+    desc: 'A student-focused attendance management experience to track subject-wise attendance, calculate safe bunk limits, predict future attendance, and plan classes with confidence.',
+    image: 'assets/AttendEase.png',
+    link: 'https://swift-workshops-092126.framer.app/attendease'
+  },
   { type: 'graphic', tag: 'Google Developer Group ', name: 'Team Reveal', desc: 'Bold halftone poster for Google devloper group team reveal. Distressed red typography on b&w portrait.', image: 'assets/card1.jpg' },
   { type: 'graphic', tag: 'Poster Design · Google Developer Group', name: 'Team 24-25 Reveal', desc: 'Playful torn-paper reveal poster with ransom-note style lettering for Google Develor Group annual team announcement.', image: 'assets/WhatsApp Image 2026-03-26 at 1.29.54 AM.jpeg' },
   { type: 'graphic', tag: 'GOOGLE DEVELOPER GROUP', name: 'Past Events Showcase', desc: 'Illustrated events list for Google Developer Group with quirky characters and a yellow-card UI style layout.', image: 'assets/WhatsApp Image 2026-03-26 at 1.29.55 AM.jpeg' },
@@ -19,23 +36,6 @@ const workProjects = [
   { type: 'uiux', tag: 'UI Design · Replicated', name: 'Logitech MX Master 3S', desc: 'Premium dark-mode product page with editorial layout, large typography, and multi-angle product shots.', image: 'assets/WhatsApp Image 2026-03-26 at 1.30.41 AM (3).jpeg' },
   { type: 'uiux', tag: 'DESIGN ORIGINAL', name: 'Dual Sense Product Card', desc: 'Gaming product card Ul with color selection, bold typography, and dark futuristic aesthetic.', image: 'assets/WhatsApp Image 2026-03-26 at 1.30.41 AM (4).jpeg' },
   { type: 'graphic', tag: 'SPILL', name: 'Spill Campus App Promo', desc: 'High-energy campus app promo with bold green gradient, Hinglish copy, and 3D UI mockups.', image: 'assets/WhatsApp Image 2026-03-26 at 1.29.55 AM (7).jpeg' },
-  {
-    //This object added by gumnaam4
-  type: 'uiux',
-  tag: 'UI/UX Design  · BRAND IDENTITY · FREELANCE',
-  name: 'MALIK – Automotive Catalogue App',
-  desc: 'A premium mobile experience for discovering catalytic converters, exploring detailed product information, and checking live metal prices.',
-  image: 'assets/Malik.jpeg',
-  pdf: 'assets/MALIK Case Study Minimal (1).pdf'
-},
-  {
-    type: 'uiux',
-    tag: 'UX CASE STUDY · PRODUCT DESIGN',
-    name: 'AttendEase – Smart Attendance Planner',
-    desc: 'A student-focused attendance management experience to track subject-wise attendance, calculate safe bunk limits, predict future attendance, and plan classes with confidence.',
-    image: 'assets/AttendEase.png',
-    link: 'https://swift-workshops-092126.framer.app/attendease'
-  },
 ];
 
 // IMAGE DATA FOR LIGHTBOX (auto-filled from workProjects)
