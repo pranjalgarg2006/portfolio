@@ -59,6 +59,22 @@ function renderWorkCards() {
     card.querySelector('.project-name').textContent = project.name;
     card.querySelector('.project-desc').textContent = project.desc;
 
+    const overlayButton = card.querySelector('.overlay-btn');
+    if (project.pdf) {
+      overlayButton.textContent = 'View Case Study';
+      overlayButton.tabIndex = -1;
+      overlayButton.setAttribute('aria-hidden', 'true');
+      card.setAttribute('role', 'link');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', `View case study: ${project.name}`);
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+          event.preventDefault();
+          window.location.href = project.pdf;
+        }
+      });
+    }
+
     /*const lbIdx = lightboxIndexByType[project.type]++;
     card.addEventListener('click', () => openLightbox(lbIdx, project.type));*/
     //Opening projectPDF

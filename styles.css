@@ -490,6 +490,11 @@ section {
   border-color: rgba(124,58,237,0.5);
   box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 30px var(--glow-purple);
 }
+.project-card:focus-visible {
+  outline: 2px solid var(--neon);
+  outline-offset: 4px;
+}
+.project-card:focus-visible .card-overlay { opacity: 1; }
 .project-img {
   width: 100%;
   aspect-ratio: 16/10;
